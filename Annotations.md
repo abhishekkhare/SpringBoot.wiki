@@ -15,7 +15,15 @@ It's a convenience annotation that combines @Controller and @ResponseBody – wh
 [Link 2](https://www.journaldev.com/21536/spring-restcontroller)
 
 * **@Autowired**
+
+A new style of Dependency Injection driven by @Autowired Annotations. This annotation allows Spring to resolve and inject collaborating beans into your bean.
+
+[Link 1](https://www.baeldung.com/spring-autowire)
+
+
 * **@PostMapping**
 * **@GetMapping**
 * **@DeleteMapping**
 * **@PutMapping**
+
+[Link 1](https://howtodoinjava.com/spring5/webmvc/controller-getmapping-postmapping/)
