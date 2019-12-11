@@ -1,22 +1,16 @@
-* **@RequestMapping**
-
-The annotation is used to map web requests to Spring Controller methods.
+* **@RequestMapping** The annotation is used to map web requests to Spring Controller methods.
 
 [Link 1](https://springframework.guru/spring-requestmapping-annotation/) 
 
 [Link 2](https://www.baeldung.com/spring-requestmapping) 
 
-* **@RestController**
-
-It's a convenience annotation that combines @Controller and @ResponseBody – which eliminates the need to annotate every request handling method of the controller class with the @ResponseBody annotation.
+* **@RestController** It's a convenience annotation that combines @Controller and @ResponseBody – which eliminates the need to annotate every request handling method of the controller class with the @ResponseBody annotation.
 
 [Link 1](https://www.baeldung.com/spring-controller-vs-restcontroller)
 
 [Link 2](https://www.journaldev.com/21536/spring-restcontroller)
 
-* **@Autowired**
-
-A new style of Dependency Injection driven by @Autowired Annotations. This annotation allows Spring to resolve and inject collaborating beans into your bean.
+* **@Autowired** A new style of Dependency Injection driven by @Autowired Annotations. This annotation allows Spring to resolve and inject collaborating beans into your bean.
 
 [Link 1](https://www.baeldung.com/spring-autowire)
 
@@ -28,10 +22,18 @@ A new style of Dependency Injection driven by @Autowired Annotations. This annot
 
 [Link 1](https://howtodoinjava.com/spring5/webmvc/controller-getmapping-postmapping/)
 
-* **@Repository**
-
-It catch persistence specific exceptions and rethrow them as one of Spring’s unified unchecked exception.
+* **@Repository** It catch persistence specific exceptions and rethrow them as one of Spring’s unified unchecked exception.
 
 [Link 1](https://www.baeldung.com/spring-component-repository-service)
 
 [Link 2](https://www.journaldev.com/21460/spring-repository-annotation)
+
+
+* **@NotNull** a constrained CharSequence, Collection, Map, or Array is valid as long as it's not null, but it can be empty
+
+* **@NotEmpty** a constrained CharSequence, Collection, Map, or Array is valid as long as it's not null and its size/length is greater than zero
+
+* **@NotBlank** a constrained String is valid as long as it's not null and the trimmed length is greater than zero
+
+[Link 1](https://www.baeldung.com/java-bean-validation-not-null-empty-blank)
+
