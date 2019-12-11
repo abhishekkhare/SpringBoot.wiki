@@ -10,6 +10,14 @@
 
 [Link 2](https://www.journaldev.com/21536/spring-restcontroller)
 
+* **@RequestBody** annotation maps the HttpRequest body to a transfer or domain object, enabling automatic deserialization of the inbound HttpRequest body onto a Java object.
+* **@ResponseBody** annotation tells a controller that the object returned is automatically serialized into JSON and passed back into the HttpResponse object.
+
+[[Link 1](https://www.baeldung.com/spring-request-response-body)
+
+[Link 2](https://www.javadevjournal.com/spring/spring-request-response-body)
+
+ 
 * **@Autowired** A new style of Dependency Injection driven by @Autowired Annotations. This annotation allows Spring to resolve and inject collaborating beans into your bean.
 
 [Link 1](https://www.baeldung.com/spring-autowire)
