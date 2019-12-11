@@ -37,3 +37,13 @@
 
 [Link 1](https://www.baeldung.com/java-bean-validation-not-null-empty-blank)
 
+* **@JsonIgnore** 
+* **@JsonProperty**
+
+[Link 1](https://www.baeldung.com/jackson-annotations)
+
+* **@Service** Spring @Service annotation is a specialization of @Component annotation. Spring Service annotation can be applied only to classes. It is used to mark the class as a service provider. Spring @Service annotation is used with classes that provide some business functionalities. We mark beans with @Service to indicate that it's holding the business logic. 
+
+[Link 1](https://www.baeldung.com/spring-component-repository-service)
+
+[Link 2](https://www.journaldev.com/21435/spring-service-annotation)
