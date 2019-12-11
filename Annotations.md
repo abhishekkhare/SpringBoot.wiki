@@ -1,57 +1,48 @@
 * **@RequestMapping** The annotation is used to map web requests to Spring Controller methods.
-
-[Link 1](https://springframework.guru/spring-requestmapping-annotation/) 
-
-[Link 2](https://www.baeldung.com/spring-requestmapping) 
-
+* [Link 1](https://springframework.guru/spring-requestmapping-annotation/) 
+* [Link 2](https://www.baeldung.com/spring-requestmapping) 
+***
 * **@RestController** It's a convenience annotation that combines @Controller and @ResponseBody – which eliminates the need to annotate every request handling method of the controller class with the @ResponseBody annotation.
-
-[Link 1](https://www.baeldung.com/spring-controller-vs-restcontroller)
-
-[Link 2](https://www.journaldev.com/21536/spring-restcontroller)
-
+* [Link 1](https://www.baeldung.com/spring-controller-vs-restcontroller)
+* [Link 2](https://www.journaldev.com/21536/spring-restcontroller)
+***
 * **@RequestBody** annotation maps the HttpRequest body to a transfer or domain object, enabling automatic deserialization of the inbound HttpRequest body onto a Java object.
 * **@ResponseBody** annotation tells a controller that the object returned is automatically serialized into JSON and passed back into the HttpResponse object.
-
-[[Link 1](https://www.baeldung.com/spring-request-response-body)
-
-[Link 2](https://www.javadevjournal.com/spring/spring-request-response-body)
-
+* [Link 1](https://www.baeldung.com/spring-request-response-body)
+* [Link 2](https://www.javadevjournal.com/spring/spring-request-response-body)
+***
  
 * **@Autowired** A new style of Dependency Injection driven by @Autowired Annotations. This annotation allows Spring to resolve and inject collaborating beans into your bean.
-
-[Link 1](https://www.baeldung.com/spring-autowire)
-
+* [Link 1](https://www.baeldung.com/spring-autowire)
+***
 
 * **@PostMapping**
 * **@GetMapping**
 * **@DeleteMapping**
 * **@PutMapping**
+* [Link 1](https://howtodoinjava.com/spring5/webmvc/controller-getmapping-postmapping/)
+***
+* **@ResponseStatus**
 
-[Link 1](https://howtodoinjava.com/spring5/webmvc/controller-getmapping-postmapping/)
-
+***
 * **@Repository** It catch persistence specific exceptions and rethrow them as one of Spring’s unified unchecked exception.
-
-[Link 1](https://www.baeldung.com/spring-component-repository-service)
-
-[Link 2](https://www.journaldev.com/21460/spring-repository-annotation)
-
+* [Link 1](https://www.baeldung.com/spring-component-repository-service)
+* [Link 2](https://www.journaldev.com/21460/spring-repository-annotation)
+***
 
 * **@NotNull** a constrained CharSequence, Collection, Map, or Array is valid as long as it's not null, but it can be empty
-
 * **@NotEmpty** a constrained CharSequence, Collection, Map, or Array is valid as long as it's not null and its size/length is greater than zero
-
 * **@NotBlank** a constrained String is valid as long as it's not null and the trimmed length is greater than zero
-
-[Link 1](https://www.baeldung.com/java-bean-validation-not-null-empty-blank)
-
+* [Link 1](https://www.baeldung.com/java-bean-validation-not-null-empty-blank)
+***
 * **@JsonIgnore** 
 * **@JsonProperty**
-
-[Link 1](https://www.baeldung.com/jackson-annotations)
-
+* [Link 1](https://www.baeldung.com/jackson-annotations)
+***
 * **@Service** Spring @Service annotation is a specialization of @Component annotation. Spring Service annotation can be applied only to classes. It is used to mark the class as a service provider. Spring @Service annotation is used with classes that provide some business functionalities. We mark beans with @Service to indicate that it's holding the business logic. 
-
-[Link 1](https://www.baeldung.com/spring-component-repository-service)
-
-[Link 2](https://www.journaldev.com/21435/spring-service-annotation)
+* [Link 1](https://www.baeldung.com/spring-component-repository-service)
+* [Link 2](https://www.journaldev.com/21435/spring-service-annotation)
+***
+* **@PreAuthorize** Spring Method Security
+* [Link 1](https://www.baeldung.com/spring-security-method-security)
+* [Link 2](https://github.com/farrelmr/introtospringdatarest/releases/tag/5.0.0)
