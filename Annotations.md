@@ -27,3 +27,11 @@ A new style of Dependency Injection driven by @Autowired Annotations. This annot
 * **@PutMapping**
 
 [Link 1](https://howtodoinjava.com/spring5/webmvc/controller-getmapping-postmapping/)
+
+* **@Repository**
+
+It catch persistence specific exceptions and rethrow them as one of Spring’s unified unchecked exception.
+
+[Link 1](https://www.baeldung.com/spring-component-repository-service)
+
+[Link 2](https://www.journaldev.com/21460/spring-repository-annotation)
