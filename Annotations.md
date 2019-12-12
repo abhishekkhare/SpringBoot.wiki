@@ -29,6 +29,12 @@
 ***
 * **@Qualifier**
 ***
+* **@Configuration** annotation indicates that a class declares one or more @Bean methods and may be processed by the Spring container to generate bean definitions and service requests for those beans at runtime.
+***
+* **@ComponentScan** Using component scan is one method of asking Spring to detect Spring-managed components. Spring needs the information to locate and register all the Spring components with the application context when the application starts.Spring can auto scan, detect, and instantiate components from pre-defined project packages. Spring can auto scan all classes annotated with the stereotype annotations @Component, @Controller, @Service, and @Repository
+***
+
+
 * **@Repository** It catch persistence specific exceptions and rethrow them as one of Spring’s unified unchecked exception.
 * [Link 1](https://www.baeldung.com/spring-component-repository-service)
 * [Link 2](https://www.journaldev.com/21460/spring-repository-annotation)
