@@ -24,10 +24,10 @@
 * **@RequestParam**
 * [Link 1](https://www.journaldev.com/3358/spring-requestmapping-requestparam-pathvariable-example)
 ***
-* **<mark>@Autowired</mark>** A new style of Dependency Injection driven by @Autowired Annotations. This annotation allows Spring to resolve and inject collaborating beans into your bean.
+* **????@Autowired?????** A new style of Dependency Injection driven by @Autowired Annotations. This annotation allows Spring to resolve and inject collaborating beans into your bean.
 * [Link 1](https://www.baeldung.com/spring-autowire)
 ***
-* **<mark>@Qualifier</mark>**
+* **?????@Qualifier?????**
 ***
 * **@Configuration** annotation indicates that a class declares one or more @Bean methods and may be processed by the Spring container to generate bean definitions and service requests for those beans at runtime.
 ***
