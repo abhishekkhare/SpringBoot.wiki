@@ -11,12 +11,7 @@
 * [Link 1](https://www.baeldung.com/spring-request-response-body)
 * [Link 2](https://www.javadevjournal.com/spring/spring-request-response-body)
 ***
- 
-* **@Autowired** A new style of Dependency Injection driven by @Autowired Annotations. This annotation allows Spring to resolve and inject collaborating beans into your bean.
-* [Link 1](https://www.baeldung.com/spring-autowire)
-***
-
-* **@PostMapping**
+ * **@PostMapping**
 * **@GetMapping**
 * **@DeleteMapping**
 * **@PutMapping**
@@ -25,14 +20,18 @@
 * **@ResponseStatus** set the status code of an HTTP response.
 * [Link 1](https://www.baeldung.com/spring-response-status)
 ***
-* **@Repository** It catch persistence specific exceptions and rethrow them as one of Spring’s unified unchecked exception.
-* [Link 1](https://www.baeldung.com/spring-component-repository-service)
-* [Link 2](https://www.journaldev.com/21460/spring-repository-annotation)
-***
 * **@PathVariable** 
 * **@RequestParam**
 * [Link 1](https://www.journaldev.com/3358/spring-requestmapping-requestparam-pathvariable-example)
 ***
+* **@Autowired** A new style of Dependency Injection driven by @Autowired Annotations. This annotation allows Spring to resolve and inject collaborating beans into your bean.
+* [Link 1](https://www.baeldung.com/spring-autowire)
+***
+* **@Repository** It catch persistence specific exceptions and rethrow them as one of Spring’s unified unchecked exception.
+* [Link 1](https://www.baeldung.com/spring-component-repository-service)
+* [Link 2](https://www.journaldev.com/21460/spring-repository-annotation)
+***
+
 * **@NotNull** a constrained CharSequence, Collection, Map, or Array is valid as long as it's not null, but it can be empty
 * **@NotEmpty** a constrained CharSequence, Collection, Map, or Array is valid as long as it's not null and its size/length is greater than zero
 * **@NotBlank** a constrained String is valid as long as it's not null and the trimmed length is greater than zero
