@@ -27,6 +27,8 @@
 * **@Autowired** A new style of Dependency Injection driven by @Autowired Annotations. This annotation allows Spring to resolve and inject collaborating beans into your bean.
 * [Link 1](https://www.baeldung.com/spring-autowire)
 ***
+* **@Qualifier**
+***
 * **@Repository** It catch persistence specific exceptions and rethrow them as one of Spring’s unified unchecked exception.
 * [Link 1](https://www.baeldung.com/spring-component-repository-service)
 * [Link 2](https://www.journaldev.com/21460/spring-repository-annotation)
